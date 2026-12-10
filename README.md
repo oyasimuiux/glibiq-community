@@ -36,6 +36,21 @@ Glibiq is an icon library built so every icon exists as one family across many v
 
 👉 **Start here:** [glibiq.com/#/explore](https://glibiq.com/#/explore)
 
+## Free icons in this repository
+
+The full **free Stroke Rounded pack — 3,441 SVG icons in 39 categories** — is in [`icons/`](icons). The same pack is also on the Figma Community.
+
+- 24×24 grid, 1.5 stroke, `currentColor` — change colour with CSS
+- Organised by category: `icons/<category>/<icon-name>.svg`
+- Use in personal and commercial projects, no attribution required
+
+```html
+<!-- Inline SVG: colour follows your text colour -->
+<span style="color:#3D5BF5">…paste icons/shopping-ecommerce/discount-percent.svg here…</span>
+```
+
+Want other styles (Solid, Duotone, Sharp, 3D and more)? Every icon comes in 23 styles at [glibiq.com](https://glibiq.com/#/pricing).
+
 ## Use it in your tools
 
 All integrations are in beta and follow the same free and premium rules. Setup steps for each one live on the website so they always stay current.
@@ -73,9 +88,9 @@ Popular requests are reviewed by the Glibiq team and labelled `planned` or `comp
 
 ## Licence
 
-This repository holds community documentation only. It does **not** contain the Glibiq icon files or application source code, and the icons are **not** open source.
+This repository contains the free Stroke Rounded pack and community documentation. It does not contain premium icons or application source code. The icons are free to use but are **not** open source.
 
-- **Free Stroke Rounded pack:** free for personal and commercial projects, no attribution needed. Redistributing the icon files as a pack is not allowed.
+- **Free Stroke Rounded pack:** free for personal and commercial projects, no attribution needed. You may not resell the icons, republish them as your own icon pack or library, or claim you created them. See [icons/LICENSE.md](icons/LICENSE.md).
 - **Premium styles:** included in paid plans.
 
 Read the full [Licence Agreement](https://glibiq.com/#/license) · See [plans](https://glibiq.com/#/pricing)
