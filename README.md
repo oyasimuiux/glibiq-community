@@ -12,6 +12,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/free_icons-3%2C441-3D5BF5" alt="3,441 free icons">
   <img src="https://img.shields.io/badge/styles-23-111111" alt="23 styles">
+  <a href="https://www.npmjs.com/package/@glibiq/icons-react"><img src="https://img.shields.io/npm/v/@glibiq/icons-react?label=npm" alt="npm"></a>
   <img src="https://img.shields.io/github/stars/oyasimuiux/glibiq-community?style=flat" alt="GitHub stars">
 </p>
 
@@ -49,6 +50,30 @@ The full **free Stroke Rounded pack — 3,441 SVG icons in 39 categories** — i
 - 24×24 grid, 1.5 stroke, `currentColor` — change colour with CSS
 - Organised by category: `icons/<category>/<icon-name>.svg`
 - Use in personal and commercial projects, no attribution required
+
+### Install from npm
+
+| Framework | Package |
+|---|---|
+| JavaScript / Web component | [`@glibiq/icons`](https://www.npmjs.com/package/@glibiq/icons) |
+| React | [`@glibiq/icons-react`](https://www.npmjs.com/package/@glibiq/icons-react) |
+| React Native | [`@glibiq/icons-react-native`](https://www.npmjs.com/package/@glibiq/icons-react-native) |
+| Vue 3 | [`@glibiq/icons-vue`](https://www.npmjs.com/package/@glibiq/icons-vue) |
+| Svelte | [`@glibiq/icons-svelte`](https://www.npmjs.com/package/@glibiq/icons-svelte) |
+| Angular | [`@glibiq/icons-angular`](https://www.npmjs.com/package/@glibiq/icons-angular) |
+
+```bash
+npm install @glibiq/icons-react
+```
+
+```jsx
+import { GlibiqIcon } from "@glibiq/icons-react";
+import { HomeIcon } from "@glibiq/icons-react/icons";
+
+<GlibiqIcon icon={HomeIcon} size={24} color="currentColor" strokeWidth={1.5} />
+```
+
+Icon names are the file names in PascalCase + `Icon`: `shopping-cart` → `ShoppingCartIcon`.
 
 ### Use from the CDN (no install)
 
@@ -91,7 +116,7 @@ All integrations are in beta and follow the same free and premium rules. Setup s
 
 📘 Setup guides: [Integrations](https://glibiq.com/#/integrations) · [Developers](https://glibiq.com/#/developers) · [MCP server](https://glibiq.com/#/mcp)
 
-> Framework packages install directly from Glibiq. They are not on the public npm or pub.dev registries yet.
+> JavaScript packages are on npm (see above). Flutter installs from Glibiq.
 
 ## Who this community is for
 
