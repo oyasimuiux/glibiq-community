@@ -10,6 +10,12 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/free_icons-3%2C441-3D5BF5" alt="3,441 free icons">
+  <img src="https://img.shields.io/badge/styles-23-111111" alt="23 styles">
+  <img src="https://img.shields.io/github/stars/oyasimuiux/glibiq-community?style=flat" alt="GitHub stars">
+</p>
+
+<p align="center">
   <a href="https://glibiq.com">Website</a> ·
   <a href="https://glibiq.com/#/explore">Browse icons</a> ·
   <a href="https://glibiq.com/#/integrations">Integrations</a> ·
@@ -44,10 +50,31 @@ The full **free Stroke Rounded pack — 3,441 SVG icons in 39 categories** — i
 - Organised by category: `icons/<category>/<icon-name>.svg`
 - Use in personal and commercial projects, no attribution required
 
-```html
-<!-- Inline SVG: colour follows your text colour -->
-<span style="color:#3D5BF5">…paste icons/shopping-ecommerce/discount-percent.svg here…</span>
+### Use from the CDN (no install)
+
+Every icon is served free from jsDelivr. Replace `<category>/<name>`:
+
 ```
+https://cdn.jsdelivr.net/gh/oyasimuiux/glibiq-community@main/icons/<category>/<name>.svg
+```
+
+```html
+<!-- As an image -->
+<img src="https://cdn.jsdelivr.net/gh/oyasimuiux/glibiq-community@main/icons/shopping-ecommerce/discount-percent.svg" width="24" height="24" alt="Discount">
+
+<!-- As a CSS mask: takes any colour -->
+<span style="display:inline-block;width:24px;height:24px;background:#3D5BF5;
+  -webkit-mask:url(https://cdn.jsdelivr.net/gh/oyasimuiux/glibiq-community@main/icons/shopping-ecommerce/discount-percent.svg) center/contain no-repeat;
+  mask:url(https://cdn.jsdelivr.net/gh/oyasimuiux/glibiq-community@main/icons/shopping-ecommerce/discount-percent.svg) center/contain no-repeat"></span>
+```
+
+### Download
+
+- **Whole pack:** click **Code → Download ZIP** at the top of this page
+- **One icon:** open it in [`icons/`](icons) and click **Download raw file**
+- **Search by name, then copy SVG/JSX:** [glibiq.com/#/explore](https://glibiq.com/#/explore)
+
+⭐ **Star this repo** to get notified when new free icons are added.
 
 Want other styles (Solid, Duotone, Sharp, 3D and more)? Every icon comes in 23 styles at [glibiq.com](https://glibiq.com/#/pricing).
 
