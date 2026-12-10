@@ -1,0 +1,18 @@
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Tool or framework
+      placeholder: e.g. Figma, React, MCP server
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried?

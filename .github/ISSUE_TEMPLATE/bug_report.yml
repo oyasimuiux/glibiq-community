@@ -1,0 +1,60 @@
+name: Bug report
+description: Something on glibiq.com, an icon or an integration is not working
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What went wrong?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options:
+        - Website (glibiq.com)
+        - Icon drawing / visual inconsistency
+        - Figma plugin
+        - Penpot plugin
+        - VS Code extension
+        - Command-line tool
+        - Framework package
+        - MCP server
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to …
+        2. Click …
+        3. See …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Browser or environment
+      placeholder: e.g. Chrome 131 on macOS, React 19, Figma desktop
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or links
+      description: Do not include licence keys or account details.

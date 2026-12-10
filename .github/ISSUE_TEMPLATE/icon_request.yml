@@ -1,0 +1,48 @@
+name: Icon request
+description: Suggest a new icon or category
+title: "[Icon]: "
+labels: ["icon-request"]
+body:
+  - type: markdown
+    attributes:
+      value: Search [glibiq.com](https://glibiq.com/#/explore) and existing requests first. If someone already asked, add a 👍 there.
+  - type: input
+    id: name
+    attributes:
+      label: Icon name
+      placeholder: e.g. Electric scooter
+    validations:
+      required: true
+  - type: textarea
+    id: meaning
+    attributes:
+      label: What should it show or mean?
+      description: Describe the idea and where you would use it.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Closest category
+      options:
+        - Not sure
+        - Accessibility
+        - AI & Technology
+        - Animals
+        - Arrows
+        - Business
+        - Communication
+        - Development & Code
+        - Devices
+        - Design & Editing
+        - Other
+  - type: input
+    id: keywords
+    attributes:
+      label: Search keywords
+      description: Words people would type to find it.
+  - type: textarea
+    id: reference
+    attributes:
+      label: Reference
+      description: Optional sketch, screenshot or link showing the idea.

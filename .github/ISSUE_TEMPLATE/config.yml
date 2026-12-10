@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/oyasimuiux/glibiq-community/discussions/categories/q-a
+    about: Questions about using Glibiq go to Q&A discussions.
+  - name: Share an idea
+    url: https://github.com/oyasimuiux/glibiq-community/discussions/categories/ideas
+    about: Open-ended ideas and suggestions.
+  - name: Browse icons on glibiq.com
+    url: https://glibiq.com/#/explore
+    about: Search all icons and styles before requesting a new one.
+  - name: Account, billing or licence help
+    url: https://glibiq.com/#/contact
+    about: Private matters. Never post account or payment details here.

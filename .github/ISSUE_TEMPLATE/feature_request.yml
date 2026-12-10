@@ -1,0 +1,43 @@
+name: Feature or integration request
+description: Suggest an improvement, style or integration
+title: "[Feature]: "
+labels: ["feature-request"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Feature title
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem being solved
+      description: What is hard or missing today?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Who is it for?
+      multiple: true
+      options:
+        - Designers
+        - Developers
+        - Startups / product teams
+        - AI tool builders
+  - type: textarea
+    id: usecase
+    attributes:
+      label: Use case
+      description: How would you use it in a real project?
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
