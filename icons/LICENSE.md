@@ -1,20 +1,14 @@
-# Glibiq Free Licence — Stroke Rounded pack
+# Glibiq free icons: CC BY 4.0
 
-The icons in this folder are the Glibiq **Free Pack** (Stroke Rounded style).
+The 3,441 Stroke Rounded icons in this folder are © Glibiq and licensed under the
+[Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/). Full text: [LICENSE](../LICENSE).
 
-**You may**
-- Use them in personal and commercial projects, including client work, websites, apps, products and marketing
-- Modify them (colour, size, stroke, composition) inside your projects
-- Ship them inside a finished product
+**No credit needed in your own work.** On top of CC BY 4.0, Glibiq lets you use the icons in your own websites, apps, products and designs without credit.
 
-No attribution is required.
+**Sharing the icon files?** If you put them in an icon set, package, plugin, template or UI kit, credit them like this:
 
-**You may not**
-- Sell, sublicense or republish the icon files on their own or as a pack
-- Upload them to another icon library or marketplace
-- Include them in templates, themes or UI kits that you sell or give away for others to reuse
-- Claim that you created them
+> Icons by [Glibiq](https://glibiq.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-This is a summary. The full and binding terms are the [Glibiq Licence Agreement](https://glibiq.com/#/license).
+and say if you changed them.
 
-© Glibiq. All rights reserved.
+The Glibiq name and logo are not part of this licence. Glibiq Premium styles are not in this repository and stay under the [Glibiq Licence Agreement](https://glibiq.com/license).

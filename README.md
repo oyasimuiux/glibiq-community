@@ -138,11 +138,19 @@ All integrations are in beta and follow the same free and premium rules. Setup s
 
 Popular requests are reviewed by the Glibiq team and labelled `planned` or `completed` so you can follow progress.
 
+## shadcn/ui
+
+Add any free icon as a component you own:
+
+```bash
+npx shadcn@latest add https://glibiq.com/r/home.json
+```
+
 ## Licence
 
 This repository contains the free Stroke Rounded pack and community documentation. It does not contain premium icons or application source code. The icons are free to use but are **not** open source.
 
-- **Free Stroke Rounded pack:** free for personal and commercial projects, no attribution needed. You may not resell the icons, republish them as your own icon pack or library, or claim you created them. See [icons/LICENSE.md](icons/LICENSE.md).
+- **Free Stroke Rounded icons (this repository):** open source under [CC BY 4.0](LICENSE). No credit needed in your own sites, apps and designs. If you share the icon files themselves, credit “Icons by Glibiq (glibiq.com)”. See [icons/LICENSE.md](icons/LICENSE.md).
 - **Premium styles:** included in paid plans.
 
 Read the full [Licence Agreement](https://glibiq.com/#/license) · See [plans](https://glibiq.com/#/pricing)
